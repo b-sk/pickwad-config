@@ -1,0 +1,7 @@
+{
+  "dailyPhotoLimit": 50,
+  "freeScanDays": 30,
+  "adsEnabled": true,
+  "rewardPhotosPerAd": 20,
+  "maxAdsPerDay": 3
+}
