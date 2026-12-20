@@ -3,5 +3,6 @@
   "freeScanDays": 30,
   "adsEnabled": true,
   "rewardPhotosPerAd": 20,
-  "maxAdsPerDay": 3
+  "maxAdsPerDay": 3,
+  "savedImagesEnabled": false
 }
